@@ -1,6 +1,6 @@
 # 学习
 
-[读书](ReadBook) | [听书](ListenBook)
+[读书](读书) | [听书](听书)
 
 ## Get Things Done
 
